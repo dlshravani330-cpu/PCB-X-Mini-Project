@@ -1,0 +1,9 @@
+{
+  "layout_id": "L2",
+  "name": "Environment Monitor",
+  "board_width_mm": 100,
+  "board_height_mm": 70,
+  "position_tolerance_mm": 1.0,
+  "angle_tolerance_deg": 5.0,
+  "functional_mode": "ENVIRONMENT"
+}
